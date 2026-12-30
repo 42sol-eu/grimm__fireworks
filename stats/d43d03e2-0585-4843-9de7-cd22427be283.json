@@ -1,0 +1,68 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:lime_banner": 8
+    },
+    "minecraft:used": {
+      "minecraft:sand": 4,
+      "minecraft:grass_block": 26,
+      "minecraft:lava_bucket": 14,
+      "minecraft:oak_button": 5,
+      "minecraft:stone_button": 2,
+      "minecraft:redstone": 2,
+      "minecraft:diamond_sword": 101,
+      "minecraft:acacia_chest_boat": 3,
+      "minecraft:snow_golem_spawn_egg": 22,
+      "minecraft:nether_quartz_ore": 24,
+      "minecraft:stone": 69,
+      "minecraft:purple_banner": 1,
+      "minecraft:water_bucket": 1,
+      "minecraft:repeating_command_block": 6,
+      "minecraft:iron_golem_spawn_egg": 13,
+      "minecraft:flint_and_steel": 2,
+      "minecraft:spawner": 2,
+      "minecraft:spruce_trapdoor": 17,
+      "minecraft:stone_bricks": 2,
+      "minecraft:command_block": 8,
+      "minecraft:short_grass": 1,
+      "minecraft:lime_banner": 19,
+      "minecraft:obsidian": 75
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 4086,
+      "minecraft:walk_one_cm": 284504,
+      "minecraft:leave_game": 17,
+      "minecraft:walk_under_water_one_cm": 3977,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 763,
+      "minecraft:boat_one_cm": 57283,
+      "minecraft:play_time": 314923,
+      "minecraft:damage_dealt": 6576,
+      "minecraft:jump": 249,
+      "minecraft:time_since_death": 4023,
+      "minecraft:drop": 8,
+      "minecraft:sprint_one_cm": 168,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 6003,
+      "minecraft:total_world_time": 314923,
+      "minecraft:fly_one_cm": 430289,
+      "minecraft:walk_on_water_one_cm": 13251,
+      "minecraft:crouch_one_cm": 909,
+      "minecraft:sneak_time": 3961,
+      "minecraft:deaths": 1
+    },
+    "minecraft:killed": {
+      "minecraft:zombified_piglin": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_button": 2,
+      "minecraft:command_block": 1,
+      "minecraft:filled_map": 1,
+      "minecraft:snowball": 29,
+      "minecraft:ochre_froglight": 1,
+      "minecraft:oak_button": 1,
+      "minecraft:wooden_spear": 1
+    }
+  },
+  "DataVersion": 4671
+}

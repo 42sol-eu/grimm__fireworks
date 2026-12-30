@@ -1,0 +1,2 @@
+# for batteries and timed blocks: no player check, no delay
+summon firework_rocket ~ ~1 ~ {LifeTime:45,FireworksItem:{id:firework_rocket,count:1,components:{fireworks:{flight_duration:2,explosions:[{shape:"burst",colors:[I;8388736],fade_colors:[I;15114495],has_twinkle:0,has_trail:0}]}}}}
